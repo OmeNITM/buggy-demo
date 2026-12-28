@@ -18,6 +18,8 @@ figure{margin:0}
 a{display:block;border-radius:6px;overflow:hidden}
 a:focus-visible{outline:3px solid #a4561c;outline-offset:3px}
 img{display:block;width:100%;height:auto;aspect-ratio:3/2;background:#e4e1dc}
+video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#303030;border-radius:6px}
+video:focus-visible{outline:3px solid #a4561c;outline-offset:3px}
 figcaption{padding:8px 2px 0;font-size:15px;color:#64564b}
 @media(max-width:700px){.g{grid-template-columns:1fr}}
 </style>
@@ -25,9 +27,10 @@ figcaption{padding:8px 2px 0;font-size:15px;color:#64564b}
 <body>
 <main>
 <h1>Двухместная багги, черновик</h1>
-<p>62 тысячи треугольников. Колёса и руль отдельными деталями. Нажмите на картинку, чтобы открыть крупно.</p>
+<p>62 430 треугольников, 64 отдельные детали. Видео записано в Blender, ниже четыре рендера.</p>
 <div class="g">
-<figure class="big"><a href="front.jpg"><img src="front.jpg" srcset="front-s.jpg 810w, front.jpg 1620w" sizes="(max-width:1320px) 95vw, 1240px" width="1620" height="1080" fetchpriority="high" alt="Багги спереди: плоский нос со стойками, фары в клетках, каркас крыши"></a><figcaption>Спереди</figcaption></figure>
+<figure class="big"><video src="blender.mp4" poster="poster.jpg" width="1920" height="1080" controls playsinline preload="metadata" aria-label="Модель багги в Blender: вращение, сетка, статистика, выбор деталей"></video><figcaption>Модель в Blender: вращение, сетка, статистика, выбор деталей. 53 секунды, без звука</figcaption></figure>
+<figure class="big"><a href="front.jpg"><img src="front.jpg" srcset="front-s.jpg 810w, front.jpg 1620w" sizes="(max-width:1320px) 95vw, 1240px" width="1620" height="1080" loading="lazy" alt="Багги спереди: плоский нос со стойками, фары в клетках, каркас крыши"></a><figcaption>Спереди</figcaption></figure>
 <figure><a href="side.jpg"><img src="side-s.jpg" srcset="side-s.jpg 810w, side.jpg 1620w" sizes="(max-width:700px) 95vw, 410px" width="810" height="540" alt="Багги сбоку"></a><figcaption>Сбоку</figcaption></figure>
 <figure><a href="rear.jpg"><img src="rear-s.jpg" srcset="rear-s.jpg 810w, rear.jpg 1620w" sizes="(max-width:700px) 95vw, 410px" width="810" height="540" alt="Багги сзади: мотор, корзины с ящиками, выхлопные трубы"></a><figcaption>Сзади</figcaption></figure>
 <figure><a href="cabin.jpg"><img src="cabin-s.jpg" srcset="cabin-s.jpg 810w, cabin.jpg 1620w" sizes="(max-width:700px) 95vw, 410px" width="810" height="540" alt="Кабина с двумя сиденьями и ремнями"></a><figcaption>Кабина</figcaption></figure>
